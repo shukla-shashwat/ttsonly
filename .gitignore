@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.part
+.venv/
+models/
+*.npy
+.streamlit/secrets.toml
